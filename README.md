@@ -35,3 +35,5 @@ Le fichier config/mail.php doit être configuré localement si nécessaire.
 Eli Perez
 Bachelor 2 Informatique
 MyDigitalSchool Paris
+
+Projet réalisé du 14 au 18 décembre 2026.
