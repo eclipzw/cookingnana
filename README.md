@@ -1,36 +1,34 @@
-﻿# Cooking Nana : Refonte du site internet
+﻿# Cooking Nana
 
-## Présentation
+Refonte du site internet d'un salon de thé et de brunch réalisée dans le cadre de mes partiels de Bachelor 2 Informatique à MyDigitalSchool Paris.
 
-J'ai réalisé ce projet dans le cadre de mes partiels de deuxième année de Bachelor Informatique à MyDigitalSchool Paris, en décembre 2026.
+Le site reprend un univers pastel avec une navigation adaptée aux ordinateurs et aux téléphones.
 
-L'objectif était de refaire le site internet de Cooking Nana, un salon de thé et de brunch, en améliorant son design et sa navigation.
+## Technologies
 
-J'ai choisi un univers pastel pour créer une ambiance douce et chaleureuse, adaptée au salon.
+- HTML
+- CSS
+- JavaScript
+- PHP
+- WampServer
 
 ## Fonctionnalités
 
 - Page d'accueil
 - Carrousel de produits
 - Consultation de la carte
-- Formulaire de réservation
-- Page de contact
-- Adaptation aux ordinateurs et aux téléphones
+- Demande de réservation
+- Formulaire de contact
+- Localisation du salon
+- Interface responsive
 
-## Technologies utilisées
+## Lancement
 
-- HTML
-- CSS
-- JavaScript
-- PHP
+Placer le projet dans le dossier www de WampServer.
 
-J'ai utilisé Visual Studio Code pour développer mon site et WampServer pour le tester en local.
+Démarrer le serveur et accéder à http://localhost/cookingnana/
 
-## Lancer le site
-
-Placer le dossier dans le répertoire www de WampServer, démarrer le serveur et accéder à http://localhost/cookingnana/.
-
-La configuration de messagerie doit être ajoutée localement si nécessaire.
+Le fichier config/mail.php doit être configuré localement si nécessaire.
 
 ## Auteur
 
